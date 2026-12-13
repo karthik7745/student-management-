@@ -36,7 +36,7 @@ export function ProfileSettingsView({
   const [savingProfile, setSavingProfile] = useState(false);
 
   const [settings, setSettings] = useState<InstitutionSettings>({
-    institution_name: 'Alderbrook University',
+    institution_name: 'Anna University',
     academic_term: 'Fall 2026',
     passing_percentage: '40',
     attendance_threshold: '75',

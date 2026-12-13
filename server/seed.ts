@@ -17,7 +17,7 @@ export function seedCampusDataset(
     {
       teacher_code: 'FAC-101',
       full_name: 'Dr. Eleanor Vance',
-      email: 'e.vance@alderbrook.edu',
+      email: 'e.vance@annauniv.edu',
       phone: '+1 555-204-1101',
       department: 'Computer Science & Engineering (CSE)',
       designation: 'Associate Professor',
@@ -26,7 +26,7 @@ export function seedCampusDataset(
     {
       teacher_code: 'FAC-102',
       full_name: 'Prof. Marcus Sterling',
-      email: 'm.sterling@alderbrook.edu',
+      email: 'm.sterling@annauniv.edu',
       phone: '+1 555-204-1102',
       department: 'Information Technology (IT)',
       designation: 'Assistant Professor',
@@ -35,7 +35,7 @@ export function seedCampusDataset(
     {
       teacher_code: 'FAC-201',
       full_name: 'Dr. Priya Nair',
-      email: 'p.nair@alderbrook.edu',
+      email: 'p.nair@annauniv.edu',
       phone: '+1 555-204-2101',
       department: 'Electronics & Communication Engineering (ECE)',
       designation: 'Professor',
@@ -44,7 +44,7 @@ export function seedCampusDataset(
     {
       teacher_code: 'FAC-301',
       full_name: 'Prof. Julian Thorne',
-      email: 'j.thorne@alderbrook.edu',
+      email: 'j.thorne@annauniv.edu',
       phone: '+1 555-204-3101',
       department: 'Mechanical Engineering (MECH)',
       designation: 'Senior Lecturer',
@@ -56,7 +56,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-001',
       full_name: 'Maya Lin',
-      email: 'maya.lin@alderbrook.edu',
+      email: 'maya.lin@annauniv.edu',
       phone: '+1 555-310-0001',
       department: 'Computer Science & Engineering (CSE)',
       course: 'B.E. Computer Science & Engineering',
@@ -67,7 +67,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-002',
       full_name: 'Liam OConnor',
-      email: 'liam.oconnor@alderbrook.edu',
+      email: 'liam.oconnor@annauniv.edu',
       phone: '+1 555-310-0002',
       department: 'Computer Science & Engineering (CSE)',
       course: 'B.Tech. Computer Science & Engineering',
@@ -78,7 +78,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-003',
       full_name: 'Sofia Alvarez',
-      email: 'sofia.alvarez@alderbrook.edu',
+      email: 'sofia.alvarez@annauniv.edu',
       phone: '+1 555-310-0003',
       department: 'Information Technology (IT)',
       course: 'B.Tech. Information Technology',
@@ -89,7 +89,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-004',
       full_name: 'Aarav Patel',
-      email: 'aarav.patel@alderbrook.edu',
+      email: 'aarav.patel@annauniv.edu',
       phone: '+1 555-310-0004',
       department: 'Computer Science & Engineering (CSE)',
       course: 'B.E. Computer Science & Engineering',
@@ -100,7 +100,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-005',
       full_name: 'Chloe Bennett',
-      email: 'chloe.bennett@alderbrook.edu',
+      email: 'chloe.bennett@annauniv.edu',
       phone: '+1 555-310-0005',
       department: 'Artificial Intelligence & Data Science (AI & DS)',
       course: 'B.Tech. Artificial Intelligence & Data Science',
@@ -111,7 +111,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-006',
       full_name: 'Noah Kim',
-      email: 'noah.kim@alderbrook.edu',
+      email: 'noah.kim@annauniv.edu',
       phone: '+1 555-310-0006',
       department: 'Electronics & Communication Engineering (ECE)',
       course: 'B.E. Electronics & Communication Engineering',
@@ -122,7 +122,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-007',
       full_name: 'Hannah Brooks',
-      email: 'hannah.brooks@alderbrook.edu',
+      email: 'hannah.brooks@annauniv.edu',
       phone: '+1 555-310-0007',
       department: 'Electronics & Communication Engineering (ECE)',
       course: 'B.Tech. Electronics & Communication Engineering',
@@ -133,7 +133,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-008',
       full_name: 'Daniel Mensah',
-      email: 'daniel.mensah@alderbrook.edu',
+      email: 'daniel.mensah@annauniv.edu',
       phone: '+1 555-310-0008',
       department: 'Electrical & Electronics Engineering (EEE)',
       course: 'B.E. Electrical & Electronics Engineering',
@@ -144,7 +144,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-009',
       full_name: 'Isabella Rossi',
-      email: 'isabella.rossi@alderbrook.edu',
+      email: 'isabella.rossi@annauniv.edu',
       phone: '+1 555-310-0009',
       department: 'Mechanical Engineering (MECH)',
       course: 'B.E. Mechanical Engineering',
@@ -155,7 +155,7 @@ export function seedCampusDataset(
     {
       student_id: 'STU-2026-010',
       full_name: 'Ethan Brooks',
-      email: 'ethan.brooks@alderbrook.edu',
+      email: 'ethan.brooks@annauniv.edu',
       phone: '+1 555-310-0010',
       department: 'Civil Engineering (CIVIL)',
       course: 'B.Tech. Civil Engineering',

@@ -144,7 +144,7 @@ export default function App() {
       >
         <div className="flex h-16 items-center justify-between border-b border-neutral-200 px-6 dark:border-neutral-800">
           <span className="text-lg font-bold tracking-tight text-neutral-900 dark:text-neutral-100 whitespace-nowrap">
-            Alderbrook
+            Anna University
           </span>
           <button
             type="button"
@@ -215,7 +215,7 @@ export default function App() {
               <Menu className="h-5 w-5" />
             </button>
             <div className="flex items-center gap-2 text-sm truncate">
-              <span className="text-neutral-400 dark:text-neutral-500">Alderbrook</span>
+              <span className="text-neutral-400 dark:text-neutral-500">Anna University</span>
               <span className="text-neutral-400 dark:text-neutral-600">/</span>
               <span className="font-medium text-neutral-900 dark:text-neutral-100 truncate">
                 {currentNavConfig.label}

@@ -270,10 +270,10 @@ export function AuthPortal({
             </h1>
             <p className="mt-1.5 text-center text-xs text-neutral-500 dark:text-neutral-400">
               {mode === 'setup'
-                ? 'Alderbrook University · First-Run Setup'
+                ? 'Anna University · First-Run Setup'
                 : mode === 'register'
-                  ? 'Alderbrook University · New Student Enrollment'
-                  : 'Alderbrook University · Admin, Faculty & Student Access'}
+                  ? 'Anna University · New Student Enrollment'
+                  : 'Anna University · Admin, Faculty & Student Access'}
             </p>
 
             {error && (
@@ -378,7 +378,7 @@ export function AuthPortal({
                     required
                     value={setupEmail}
                     onChange={(e) => setSetupEmail(e.target.value)}
-                    placeholder="admin@alderbrook.edu"
+                    placeholder="admin@annauniv.edu"
                     className={compactInputClass}
                   />
                 </div>
@@ -451,7 +451,7 @@ export function AuthPortal({
                         className={compactInputClass}
                       />
                       <p className="mt-1 text-[11px] text-neutral-500 dark:text-neutral-400">
-                        Creates logins for e.vance@alderbrook.edu (Teacher) and maya.lin@alderbrook.edu (Student).
+                        Creates logins for e.vance@annauniv.edu (Teacher) and maya.lin@annauniv.edu (Student).
                       </p>
                     </div>
                   )}
@@ -510,7 +510,7 @@ export function AuthPortal({
                       required
                       value={regEmail}
                       onChange={(e) => setRegEmail(e.target.value)}
-                      placeholder="jordan.lee@alderbrook.edu"
+                      placeholder="jordan.lee@annauniv.edu"
                       className={compactInputClass}
                     />
                   </div>

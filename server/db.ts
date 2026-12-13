@@ -124,7 +124,7 @@ export function initializeDatabase(): void {
   `);
 
   const defaultSettings: Array<[string, string]> = [
-    ['institution_name', 'Alderbrook University'],
+    ['institution_name', 'Anna University'],
     ['academic_term', 'Fall 2026'],
     ['passing_percentage', '40'],
     ['attendance_threshold', '75'],
@@ -136,6 +136,12 @@ export function initializeDatabase(): void {
   for (const [key, value] of defaultSettings) {
     insertSetting.run(key, value);
   }
+
+  db.prepare(
+    `UPDATE institution_settings
+     SET value = 'Anna University'
+     WHERE key = 'institution_name' AND value = 'Alderbrook University'`
+  ).run();
 }
 
 export function logActivity(
